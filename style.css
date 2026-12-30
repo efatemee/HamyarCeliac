@@ -255,3 +255,34 @@ input:focus {
     display: flex;
     justify-content: start;
 }
+
+/* button --------------------------------------------------------*/
+
+.buttongray {
+    background-color: #7d7d7d;
+    border-style: none;
+    border-radius: 15px;
+    display:inline-flex;
+    justify-content: center;
+    align-items: center;
+    position:relative; 
+    overflow: hidden;
+    margin: 40px 0;
+    margin-right: 10px;
+    padding: 10px 15px;
+    color: aliceblue;
+    font-weight: bold;
+    font-size: medium;
+    position: relative;
+    z-index: 1; 
+    
+}
+
+.buttongray svg{
+     position: relative; 
+    z-index: 1; 
+    }
+
+
+
+       
